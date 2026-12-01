@@ -13,8 +13,9 @@ class Solution {
                 while (set.contains(n + lenght)){
                     lenght++;
                 }
+                longest = Math.max(longest, lenght);
             }
-            longest = Math.max(longest, lenght);
+            
         }
 
         return longest;
