@@ -9,11 +9,9 @@ class Solution {
 
         for(int n: set){
             int lenght = 1;
-            boolean flag = false;
             if(!set.contains(n - 1)){
                 while (set.contains(n + lenght)){
                     lenght++;
-                    flag = true;
                 }
                  longest = Math.max(longest, lenght);
             }
